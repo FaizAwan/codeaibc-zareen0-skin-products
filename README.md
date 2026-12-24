@@ -1,2 +1,5 @@
-# codeaibc-zareen0-skin-products
-skin products by Zareen
+# skin products
+
+Built by **Zareen** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/zareen0/skin-products/
